@@ -94,10 +94,10 @@ Everything profiled for Workable is published on APIs.io rather than in this rep
 - [Workable Requisitions API](https://apis.io/apis/workable/workable-requisitions-api/) — The Requisitions API from Workable — 4 operation(s) for requisitions.
 - [Workable Stages API](https://apis.io/apis/workable/workable-stages-api/) — Read pipeline stages configured for a job and move candidates between stages (sourced, applied, phone screen, interview, offer, hired).
 - [Workable Subscriptions API](https://apis.io/apis/workable/workable-subscriptions-api/) — The Subscriptions API from Workable — 2 operation(s) for subscriptions.
-- [Workable Custom Attributes API](https://apis.io/apis/workable/workable-custom-attributes-api/) — The Custom Attributes API from Workable — 2 operation(s) for custom attributes.
-- [Workable Review Cycles API](https://apis.io/apis/workable/workable-review-cycles-api/) — The Review Cycles API from Workable — 2 operation(s) for review cycles.
-- [Workable Time Off API](https://apis.io/apis/workable/workable-time-off-api/) — The Time Off API from Workable — 4 operation(s) for time off.
-- [Workable Time Tracking API](https://apis.io/apis/workable/workable-time-tracking-api/) — The Time Tracking API from Workable — 3 operation(s) for time tracking.
+- [Workable Custom Attributes API](https://apis.io/apis/workable/workable-custom-attributes-api/) — The Custom Attributes API from Workable, for custom attributes.
+- [Workable Review Cycles API](https://apis.io/apis/workable/workable-review-cycles-api/) — The Review Cycles API from Workable, for review cycles.
+- [Workable Time Off API](https://apis.io/apis/workable/workable-time-off-api/) — The Time Off API from Workable, for time off.
+- [Workable Time Tracking API](https://apis.io/apis/workable/workable-time-tracking-api/) — The Time Tracking API from Workable, for time tracking.
 
 ### Published properties
 
@@ -129,6 +129,12 @@ Postman and Open Collection request collections.
 - [Workable Accounts Subscriptions API](https://apis.io/collections/workable/open-workable-subscriptions-api/)
 - [Workable Accounts TimeOff API](https://apis.io/collections/workable/open-workable-timeoff-api/)
 - [Workable Accounts TimeTracking API](https://apis.io/collections/workable/open-workable-timetracking-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Workable API Rules](https://apis.io/rules/workable/workable-rules/)
 
 #### Security (3)
 
@@ -162,10 +168,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.workable.com/)
 - [Documentation](https://workable.readme.io/)
+- [Getting started](https://www.workable.com/developers/partner-program/hris-onboarding)
 - [API reference](https://workable.readme.io/reference)
 - [Pricing](https://www.workable.com/pricing)
 - [Support](https://help.workable.com/)
 - [Blog](https://resources.workable.com/)
+- [Security](https://www.workable.com/security)
+- [Compliance](https://www.workable.com/security)
 - [Terms of service](https://www.workable.com/terms)
 - [Privacy policy](https://www.workable.com/privacy-policy)
 - [GitHub](https://github.com/Workable)
@@ -173,18 +182,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
-| Contract quality | 46.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Discoverability | 55.4 |
+| Contract quality | 52.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 43.4 |
+| Access clarity | 55.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 22.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,15 +209,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | documented (partial credit) |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Employment & Payroll
+**Regulatory alignment 14.7** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/workable/](https://apis.io/providers/workable/).
 
